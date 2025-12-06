@@ -19,6 +19,13 @@ all written in simple language and organized for quick learning.
 
 <br>
 
+### 🙌 Acknowledgement
+
+All Jupyter notebooks in this repository are based on the excellent work of  
+**[@mrdbourke](https://github.com/mrdbourke)**.  
+Full credit for the notebook content goes to him — I am using them purely for learning purposes.
+
+
 ## 📘 **About This Repository**
 
 This repository is my personal PyTorch learning space.  
