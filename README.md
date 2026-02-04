@@ -72,11 +72,3 @@ This is mainly for personal learning,
 but suggestions or improvements are always appreciated!
 
 <br>
-
-<div align="center">
-
-### ⭐ If you find this repo useful or interesting, consider giving it a star!
-
-<img src="https://github.githubassets.com/images/icons/emoji/unicode/2b50.png" width="30"/>
-
-</div>
